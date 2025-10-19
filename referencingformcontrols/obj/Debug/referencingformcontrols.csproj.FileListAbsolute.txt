@@ -1,0 +1,11 @@
+C:\referencingformcontrols\bin\Debug\referencingformcontrols.exe.config
+C:\referencingformcontrols\bin\Debug\referencingformcontrols.exe
+C:\referencingformcontrols\bin\Debug\referencingformcontrols.pdb
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.csproj.AssemblyReference.cache
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.Form1.resources
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.Form2.resources
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.Properties.Resources.resources
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.csproj.GenerateResource.cache
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.csproj.CoreCompileInputs.cache
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.exe
+C:\referencingformcontrols\obj\Debug\referencingformcontrols.pdb

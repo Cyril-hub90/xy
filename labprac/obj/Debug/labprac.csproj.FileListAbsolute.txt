@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\labprac\bin\Debug\labprac.exe.config
+C:\Users\User\source\repos\labprac\bin\Debug\labprac.exe
+C:\Users\User\source\repos\labprac\bin\Debug\labprac.pdb
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.Form1.resources
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.Properties.Resources.resources
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.csproj.GenerateResource.cache
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.exe
+C:\Users\User\source\repos\labprac\obj\Debug\labprac.pdb

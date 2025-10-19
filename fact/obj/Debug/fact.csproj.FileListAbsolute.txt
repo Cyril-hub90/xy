@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\fact\obj\Debug\fact.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\fact\obj\Debug\fact.Form1.resources
+C:\Users\User\source\repos\fact\obj\Debug\fact.Form2.resources
+C:\Users\User\source\repos\fact\obj\Debug\fact.Properties.Resources.resources
+C:\Users\User\source\repos\fact\obj\Debug\fact.csproj.GenerateResource.cache
+C:\Users\User\source\repos\fact\obj\Debug\fact.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\fact\bin\Debug\fact.exe.config
+C:\Users\User\source\repos\fact\bin\Debug\fact.exe
+C:\Users\User\source\repos\fact\bin\Debug\fact.pdb
+C:\Users\User\source\repos\fact\obj\Debug\fact.exe
+C:\Users\User\source\repos\fact\obj\Debug\fact.pdb

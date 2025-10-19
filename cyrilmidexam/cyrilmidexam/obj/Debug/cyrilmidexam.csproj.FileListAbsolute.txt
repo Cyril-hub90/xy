@@ -1,0 +1,11 @@
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\bin\Debug\cyrilmidexam.exe.config
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\bin\Debug\cyrilmidexam.exe
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\bin\Debug\cyrilmidexam.pdb
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.Form1.resources
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.Form2.resources
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.Properties.Resources.resources
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.csproj.GenerateResource.cache
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.exe
+C:\Users\User\source\repos\cyrilmidexam\cyrilmidexam\obj\Debug\cyrilmidexam.pdb
